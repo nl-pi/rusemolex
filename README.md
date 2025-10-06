@@ -35,7 +35,48 @@ Russian Emotion Lexicon (RusEmoLex) — это эмоциональный лек
 ## Состав
 
 RusEmoLex включает 1024 лексические единицы, размеченные по:
-- частеречной принадлежности
-- эмоциональному классу
-- категории источников, где встречается слово
-- количеству вхождений в источники
+- частеречной принадлежности;
+- эмоциональному классу;
+- категории источников, где встречается слово (А - для источников высокой надежности, то есть лексикографических ресурсов и корпусных данных, В - для датасетов или переводных ресурсов, АВ - смешанный состав источников);
+- количеству вхождений в источники.
+
+# RusEmoLex - Russian Emotion Lexicon
+
+## Citation
+
+When using the RusEmoLex resource, please cite the following publication:
+
+```
+Iaroshenko,  Polina  V.  &  Natalia V.  Loukachevitch.  2025.  RusEmoLex:  Russian  Emotion  Lexicon.
+Russian  Journal  of  Linguistics  29 (3).  659–687. https://doi.org/10.22363/2687-0088-44439
+```
+
+## Overview
+
+Russian Emotion Lexicon (RusEmoLex) is an emotional lexicon constructed through the integration of various available Russian-language sources:
+- lexicographic resources (dictionaries and thesauri);
+- corpus data;
+- word-emotion association lexicons;
+- machine learning datasets.
+
+## Development Methodology
+
+The creation of RusEmoLex comprises the following stages:
+1. Compiliation of initial emotional words lists from available sources.
+2. Integration of lists through the intersection of word sets from all sources.
+3. Selection of lexical items for RusEmoLex based on the criteria outlined below.
+
+## Inclusion Criteria for RusEmoLex
+
+For inclusion in RusEmoLex, a lexical unit must satisfy the following criteria:
+1. Source frequency - the lexical unit must appear in two or more sources.
+2. Source quality - at least one source must be a non-translated lexicographic or corpus resource.
+3. Class designation - the lexical unit must possess an emotional class established by consensus across multiple sources.
+
+## Content
+
+RusEmoLex comprises 1,024 lexical units, annotated according to:
+- PoS;
+- emotional class label;
+- source category attribution - A: high-reliability sources (lexicographic resources and corpus data); B: supplementary sources (datasets and translated resources); AB: mixed-source attribution)
+- frequency of occurrence across sources.
