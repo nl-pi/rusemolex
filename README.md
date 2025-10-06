@@ -59,7 +59,7 @@ Russian Emotion Lexicon (RusEmoLex) is an emotional lexicon constructed through 
 - word-emotion association lexicons;
 - machine learning datasets.
 
-## Development Methodology
+## Development
 
 The creation of RusEmoLex comprises the following stages:
 1. Compiliation of initial emotional words lists from available sources.
